@@ -1,1 +1,3 @@
-# Compound Mixing EngineCompound mixing work, part of the biochemical-works repository.
+# Compound Mixing Engine
+
+Compound mixing work, part of the biochemical-works repository.
